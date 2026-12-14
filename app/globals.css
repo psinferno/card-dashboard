@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+/* Farben aus dem 3072 Cards Logo: Grün → Türkis → Blau → Violett */
+@theme {
+  --color-brand-green: #3ec46d;
+  --color-brand-teal: #2894ae;
+  --color-brand-blue: #3173a6;
+  --color-brand-purple: #6a52b0;
+
+  --color-bg: #070d09;
+  --color-surface: #0f1a14;
+  --color-surface-2: #16241c;
+  --color-line: #22342a;
+  --color-muted: #8fa398;
+
+  --color-gain: #3ec46d;
+  --color-loss: #f2667a;
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background:
+    radial-gradient(ellipse at top, rgb(40 148 174 / 0.12), transparent 60%),
+    var(--color-bg);
+  color: #e8efe9;
+}
+
+.brand-gradient-text {
+  background: linear-gradient(90deg, var(--color-brand-green), var(--color-brand-teal), var(--color-brand-blue), var(--color-brand-purple));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
